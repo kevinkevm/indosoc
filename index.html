@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f4">
+  <meta name="description" content="The next IndoSoc event and links to join the Indonesian Student Society.">
+  <title>IndoSoc · Indonesian Student Society</title>
+  <link rel="icon" href="indosoc-logo.png">
+  <style>
+    @font-face {
+      font-family: "Bricolage Grotesque";
+      src: url("fonts/bricolage-grotesque-latin.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      background: #faf8f4;
+      color: #271f1d;
+      --red: #a3252d;
+      --muted: #6b5c56;
+      --line: #e9e1da;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
+
+    .page {
+      width: min(100% - 2rem, 25rem);
+      margin-inline: auto;
+      padding-block: clamp(2.75rem, 9vw, 5rem) 3rem;
+      text-align: center;
+    }
+
+    .profile { margin-block-end: 1.6rem; }
+
+    .logo {
+      display: block;
+      width: 5rem;
+      height: 5rem;
+      margin-inline: auto;
+      object-fit: contain;
+      /* Center the mark within the transparent padding in the supplied PNG. */
+      transform: scale(1.5) translate(1.5%, 1%);
+    }
+
+    .profile h1 {
+      margin: .65rem 0 .2rem;
+      font-size: 2.25rem;
+      font-weight: 780;
+      line-height: 1.1;
+      letter-spacing: -.045em;
+    }
+
+    .profile p { margin: 0; color: var(--muted); font-size: .94rem; }
+
+    .event {
+      margin-block-end: .85rem;
+      padding: 1rem .9rem;
+      border: 1px solid #efdbd8;
+      border-radius: .9rem;
+      background: #f8eeeb;
+    }
+
+    .text-card {
+      margin-block-start: 1.25rem;
+      padding: 1.2rem 1rem;
+      border-radius: .65rem;
+      background: #71282d;
+      color: #fff9f6;
+    }
+
+    .text-card h2 {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .text-card p {
+      margin: .4rem 0 0;
+      color: #f6e6e4;
+      font-size: .9rem;
+      line-height: 1.5;
+    }
+
+    .event h2 {
+      margin: 0;
+      color: #8e262d;
+      font-size: .69rem;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .event-name {
+      margin: .35rem 0 .2rem;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .event-meta {
+      margin: .16rem 0 0;
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.45;
+    }
+
+    .event-meta:empty { display: none; }
+
+    .event-rsvp {
+      display: inline-grid;
+      min-height: 2.75rem;
+      align-items: center;
+      padding-inline: .75rem;
+      color: var(--red);
+      font-size: .9rem;
+      font-weight: 700;
+      text-underline-offset: .18em;
+    }
+
+    .links {
+      display: grid;
+      gap: .65rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .links a {
+      display: grid;
+      min-height: 3.25rem;
+      place-items: center;
+      padding: .65rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: .9rem;
+      background: #fffdfb;
+      color: inherit;
+      font-size: .95rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .links a:not([href]) { color: var(--muted); }
+    .links a[href]:hover { border-color: var(--red); color: var(--red); }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="profile">
+      <img class="logo" src="indosoc-logo.png" alt="" width="80" height="80">
+      <h1>Selamat Datang!</h1>
+      <p>Indonesian Student Society @ Newcastle University</p>
+    </header>
+
+    <!-- EVENT: Edit this block, copy it for another event, or remove it when there's no event. -->
+    <section class="event">
+      <h2>exam season</h2>
+      <p class="event-name"></p>
+      <p class="event-meta">The Indonesian Society is taking a small break during exam season. We will be back after exams are done in late January!</p>
+      <p class="event-meta"></p>
+      <!-- To add RSVP, uncomment this line and replace the URL.
+      <a class="event-rsvp" href="https://example.com">RSVP</a>
+      -->
+    </section>
+
+    <!-- LINKS: Add href="https://your-link" to each <a>. Copy a line to add a card. -->
+    <ul class="links" aria-label="IndoSoc links">
+      <li><a>NUSU IndoSoc Memberships will be available soon!</a></li>
+      <li><a href="https://www.instagram.com/indosoc_ncl/" >Instagram</a></li>
+      <!-- Add href="mailto:YOUR_EMAIL_ADDRESS" once the committee inbox is confirmed. -->
+      <li><a href="mailto:contact@indosocncl.site">Contact Email</a></li>
+    </ul>
+
+    <!-- TEXT CARD: Change the heading and paragraph, or copy this block to add sanother. -->
+    <section class="text-card">
+      <h2>Have a question or an idea?</h2>
+      <p>Please DM us! We appreciate all feedback, ideas and try to be as much help as possible!</p>
+    </section>
+
+    </section>
+  </main>
+</body>
+</html>
